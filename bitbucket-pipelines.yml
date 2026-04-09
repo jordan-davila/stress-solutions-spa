@@ -1,0 +1,38 @@
+image: node:22
+
+pipelines:
+  branches:
+    stage:
+      - step:
+          name: Lint & Typecheck
+          caches:
+            - node
+          script:
+            - corepack enable && corepack prepare pnpm@latest --activate
+            - pnpm install --frozen-lockfile
+            - pnpm test
+      - step:
+          name: Lighthouse Audit
+          size: 2x
+          caches:
+            - node
+          script:
+            - apt-get update && apt-get install -y chromium
+            - export PUPPETEER_EXECUTABLE_PATH=$(which chromium)
+            - corepack enable && corepack prepare pnpm@latest --activate
+            - pnpm install --frozen-lockfile
+            - |
+              for i in $(seq 1 12); do
+                STATUS=$(curl -s -o /dev/null -w '%{http_code}' \
+                  -H "x-vercel-protection-bypass: $VERCEL_PROTECTION_BYPASS_SECRET" \
+                  "$VERCEL_URL")
+                [ "$STATUS" = "200" ] && break
+                sleep 5
+              done
+              [ "$STATUS" != "200" ] && echo "Timed out waiting for $VERCEL_URL" && exit 1
+            - bash services/unlighthouse/audit.sh --url "$VERCEL_URL"
+            - git config user.name "Bitbucket Pipeline"
+            - git config user.email "$BITBUCKET_GIT_EMAIL"
+            - git add public/audit/
+            - 'git commit -m "chore: update lighthouse reports [skip ci]"'
+            - git push
