@@ -1,0 +1,61 @@
+import { Slot } from '@radix-ui/react-slot'
+import { cn } from '@utils'
+import { type VariantProps, cva } from 'class-variance-authority'
+import * as React from 'react'
+import { Star } from '@ui/components'
+
+export type ButtonProps = React.ComponentProps<'button'> &
+  VariantProps<typeof buttonVariants> & {
+    asChild?: boolean
+    hideStar?: boolean
+  }
+
+const buttonVariants = cva(
+  'inline-flex items-center gap-5 rounded-max border-[1.5px] border-brown px-6 py-[19px] text-body-sm font-medium uppercase transition-colors',
+  {
+    variants: {
+      variant: {
+        brown: 'bg-brown text-white hover:bg-transparent hover:text-brown',
+        yellow: 'bg-yellow text-brown hover:bg-brown hover:text-white',
+        outline: 'bg-transparent text-brown hover:bg-brown hover:text-white',
+      },
+    },
+    defaultVariants: {
+      variant: 'brown',
+    },
+  }
+)
+
+export function Button({
+  className,
+  variant,
+  asChild = false,
+  hideStar = false,
+  children,
+  disabled,
+  ...props
+}: ButtonProps) {
+  const star = !hideStar && <Star className="h-3.5 w-3.5 shrink-0" />
+
+  if (asChild && React.isValidElement<Record<string, unknown>>(children)) {
+    return React.cloneElement(children, {
+      ...props,
+      className: cn(
+        buttonVariants({ variant, className }),
+        children.props.className as string | undefined
+      ),
+    }, children.props.children as React.ReactNode, star)
+  }
+
+  return (
+    <button
+      data-slot="button"
+      className={cn(buttonVariants({ variant, className }))}
+      disabled={disabled}
+      {...props}
+    >
+      {children}
+      {star}
+    </button>
+  )
+}
