@@ -4,16 +4,15 @@
   --font-serif: var(--font-serif);
 
   /* Brand Colors */
-  --color-white: #fffbef;
-  --color-brown: #5f471d;
-  --color-yellow: #ffdea3;
-  --color-brown-5: #5f471d0d;
-  --color-brown-10: #5f471d1a;
-  --color-brown-15: #5f471d26;
-  --color-brown-25: #5f471d40;
-  --color-brown-50: #5f471d80;
-  --color-brown-70: #5f471db3;
-  --color-yellow-70: #ffdea3b3;
+  --color-background: #fffbef;
+  --color-primary: #5f471d;
+  --color-accent: #ffdea3;
+  --color-muted: #5f471d0d;
+  --color-border: #5f471d26;
+  --color-overlay: #5f471d40;
+  --color-secondary: #5f471d80;
+  --color-foreground-muted: #5f471db3;
+  --color-accent-muted: #ffdea3b3;
 
   /* Breakpoints */
   --breakpoint-desktop: 64rem; /* 1024px */

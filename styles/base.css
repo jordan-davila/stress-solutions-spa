@@ -10,7 +10,7 @@
   }
 
   body {
-    @apply bg-white text-brown;
+    @apply bg-background text-primary;
     font-family: var(--font-sans);
   }
 }

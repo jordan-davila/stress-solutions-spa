@@ -36,17 +36,17 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-yellow pt-40 pb-24">
+      <section className="relative overflow-hidden bg-accent pt-40 pb-24">
         <div className="relative z-10 mx-auto max-w-container-max-width px-container-padding">
           <div className="flex flex-col items-center text-center">
             <div className="flex flex-col items-center gap-3">
-              <div className="rounded-max bg-white px-2.5 py-1.5 text-eyebrow font-medium text-brown uppercase">
+              <div className="rounded-max bg-background px-2.5 py-1.5 text-eyebrow font-medium text-primary uppercase">
                 {treatment.category}
               </div>
-              <h1 className="font-display text-h1 text-brown">
+              <h1 className="font-display text-h1 text-primary">
                 {treatment.name}
               </h1>
-              <p className="max-w-[448px] text-body-xl text-brown-70">{treatment.description}</p>
+              <p className="max-w-[448px] text-body-xl text-foreground-muted">{treatment.description}</p>
             </div>
 
             <div className="mt-4 flex items-center gap-2.5">
@@ -61,7 +61,7 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
             <img
               src={treatment.image}
               alt={treatment.name}
-              className="mt-10 aspect-[4/3] w-full max-w-[800px] rounded-xl border border-brown-15 object-cover"
+              className="mt-10 aspect-[4/3] w-full max-w-[800px] rounded-xl border border-border object-cover"
             />
           </div>
         </div>
@@ -75,29 +75,29 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
             <div className="flex flex-col gap-16" id="overview">
               {/* Overview */}
               <div className="flex flex-col gap-4">
-                <h2 className="font-serif text-h3 italic text-brown">
+                <h2 className="font-serif text-h3 italic text-primary">
                   Overview
                 </h2>
-                <p className="max-w-[592px] text-body-md text-brown-70">{treatment.overview}</p>
+                <p className="max-w-[592px] text-body-md text-foreground-muted">{treatment.overview}</p>
               </div>
 
               {/* Add-Ons */}
               <div className="flex flex-col gap-5">
-                <h3 className="font-display text-h3 text-brown">
+                <h3 className="font-display text-h3 text-primary">
                   Add-Ons
                 </h3>
                 <div className="grid grid-cols-2 gap-5">
                   {addons.map((addon) => (
                     <div
                       key={addon.name}
-                      className="flex items-center gap-3 rounded-m border border-brown-15 p-5"
+                      className="flex items-center gap-3 rounded-m border border-border p-5"
                     >
-                      <Star className="h-6 w-6 shrink-0 text-brown" />
+                      <Star className="h-6 w-6 shrink-0 text-primary" />
                       <div>
-                        <p className="text-body-sm font-medium text-brown uppercase">
+                        <p className="text-body-sm font-medium text-primary uppercase">
                           {addon.name}
                         </p>
-                        <p className="text-body-sm font-medium text-brown-70 uppercase">
+                        <p className="text-body-sm font-medium text-foreground-muted uppercase">
                           +${addon.price}
                         </p>
                       </div>
@@ -108,19 +108,19 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
 
               {/* Why You'll Love It */}
               <div className="flex flex-col gap-5">
-                <h3 className="font-display text-h3 text-brown">
+                <h3 className="font-display text-h3 text-primary">
                   Why You&apos;ll Love It
                 </h3>
                 <div className="grid grid-cols-2 gap-x-5 desktop:grid-cols-3">
                   {benefits.map((benefit) => (
                     <div
                       key={benefit.title}
-                      className="flex flex-col gap-0.5 border-t border-brown-15 pt-4"
+                      className="flex flex-col gap-0.5 border-t border-border pt-4"
                     >
-                      <h4 className="font-display text-h4 text-brown">
+                      <h4 className="font-display text-h4 text-primary">
                         {benefit.title}
                       </h4>
-                      <p className="text-body-sm text-brown-70">{benefit.description}</p>
+                      <p className="text-body-sm text-foreground-muted">{benefit.description}</p>
                     </div>
                   ))}
                 </div>
@@ -128,7 +128,7 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
 
               {/* Need Guidance? */}
               <div className="flex flex-col gap-5">
-                <h3 className="font-display text-h3 text-brown">
+                <h3 className="font-display text-h3 text-primary">
                   Need Guidance?
                 </h3>
                 <div className="flex items-center gap-2.5">
@@ -144,14 +144,14 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
 
             {/* Right column — Pricing sidebar */}
             <div className="desktop:order-none order-first">
-              <div className="sticky top-37 overflow-hidden rounded-[24px] border border-brown-15 bg-brown-5">
+              <div className="sticky top-37 overflow-hidden rounded-[24px] border border-border bg-muted">
                 {/* Accent line */}
-                <div className="absolute top-0 right-0 left-0 h-[2px] bg-brown" />
+                <div className="absolute top-0 right-0 left-0 h-[2px] bg-primary" />
 
                 {/* Price section */}
-                <div className="border-b border-brown-15 p-8">
-                  <p className="text-eyebrow font-medium text-brown-70 uppercase">Price:</p>
-                  <div className="mt-1 font-display text-body-xl text-brown">
+                <div className="border-b border-border p-8">
+                  <p className="text-eyebrow font-medium text-foreground-muted uppercase">Price:</p>
+                  <div className="mt-1 font-display text-body-xl text-primary">
                     ${treatment.price}/hour
                   </div>
                   <Button asChild variant="brown" className="mt-4 w-full justify-center">
@@ -161,12 +161,12 @@ export function TreatmentDetail({ treatment }: { treatment: TreatmentData }) {
 
                 {/* What's Inside section */}
                 <div className="p-8">
-                  <p className="text-eyebrow font-medium text-brown-70 uppercase">
+                  <p className="text-eyebrow font-medium text-foreground-muted uppercase">
                     What&apos;s Inside:
                   </p>
                   <div className="mt-3 flex flex-col gap-3">
                     {pricingBenefits.map((benefit) => (
-                      <div key={benefit} className="flex items-center gap-2 text-brown">
+                      <div key={benefit} className="flex items-center gap-2 text-primary">
                         <Star className="h-2.5 w-2.5 shrink-0" />
                         <span className="text-body-sm">{benefit}</span>
                       </div>

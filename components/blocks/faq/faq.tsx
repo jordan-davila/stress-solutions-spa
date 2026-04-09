@@ -69,12 +69,12 @@ function FaqAccordionItem({ item }: { item: FaqItem }) {
   const [open, setOpen] = useState(false)
 
   return (
-    <div className="overflow-hidden rounded-m border border-brown-15 p-6 transition-colors hover:bg-brown-10">
+    <div className="overflow-hidden rounded-m border border-border p-6 transition-colors hover:bg-muted">
       <button
         onClick={() => setOpen(!open)}
         className="flex w-full cursor-pointer items-start justify-between gap-6 text-left"
       >
-        <p className="text-body-xl text-brown">{item.question}</p>
+        <p className="text-body-xl text-primary">{item.question}</p>
         <CaretDown open={open} />
       </button>
       <div
@@ -83,7 +83,7 @@ function FaqAccordionItem({ item }: { item: FaqItem }) {
         }`}
       >
         <div className="overflow-hidden">
-          <p className="mt-3 max-w-[520px] text-body-sm text-brown-70">{item.answer}</p>
+          <p className="mt-3 max-w-[520px] text-body-sm text-foreground-muted">{item.answer}</p>
         </div>
       </div>
     </div>
@@ -107,10 +107,10 @@ export function Faq() {
         <div className="flex flex-col items-center gap-10">
           {/* Section heading */}
           <div className="flex flex-col items-center gap-3 text-center">
-            <span className="text-eyebrow font-medium text-brown-70 uppercase">
+            <span className="text-eyebrow font-medium text-foreground-muted uppercase">
               Questions &amp; Answers
             </span>
-            <h2 className="text-h2 text-brown">
+            <h2 className="text-h2 text-primary">
               <span className="font-display">All You Need </span>
               <span className="font-serif italic">to Know</span>
             </h2>

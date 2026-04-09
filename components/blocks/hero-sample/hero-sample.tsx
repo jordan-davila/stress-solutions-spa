@@ -24,7 +24,7 @@ export function HeroSample({ fields }: BaseSectionProps<Fields>) {
     <Container
       id={anchorId}
       data-section-variant={variant}
-      className="bg-white pt-32 pb-20 desktop:pt-40 desktop:pb-28"
+      className="bg-background pt-32 pb-20 desktop:pt-40 desktop:pb-28"
     >
       {/* Copy block */}
       <div className="mx-auto flex max-w-205 flex-col items-center gap-7 text-center desktop:gap-10">

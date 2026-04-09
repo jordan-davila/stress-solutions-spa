@@ -51,21 +51,21 @@ const RIGHT_REVIEWS = [
 
 function ReviewCard({ name, treatment, quote }: { name: string; treatment: string; quote: string }) {
   return (
-    <div className="flex flex-col gap-5 rounded-m border border-brown-15 bg-brown-5 p-6">
+    <div className="flex flex-col gap-5 rounded-m border border-border bg-muted p-6">
       <div className="flex flex-col gap-1">
         <p className="text-body-lg">{name}</p>
-        <p className="text-eyebrow font-medium tracking-[0.02em] text-brown-70 uppercase">
+        <p className="text-eyebrow font-medium tracking-[0.02em] text-foreground-muted uppercase">
           {treatment}
         </p>
       </div>
-      <p className="max-w-[256px] text-body-sm text-brown-70">&ldquo;{quote}&rdquo;</p>
+      <p className="max-w-[256px] text-body-sm text-foreground-muted">&ldquo;{quote}&rdquo;</p>
     </div>
   )
 }
 
 export function Testimonials() {
   return (
-    <section className="overflow-clip border-y border-brown-15 bg-brown-5 py-40">
+    <section className="overflow-clip border-y border-border bg-muted py-40">
       <div className="mx-auto max-w-container-max-width px-container-padding">
         {/* 2-column grid: sticky heading LEFT, review cards RIGHT */}
         <div className="grid grid-cols-1 gap-5 desktop:grid-cols-2">

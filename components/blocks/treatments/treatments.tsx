@@ -72,21 +72,21 @@ type TreatmentsProps = {
 
 export function Treatments({ bg = 'brown-5' }: TreatmentsProps) {
   return (
-    <section className={`border-b border-brown-15 ${bg === 'yellow' ? 'bg-yellow' : 'bg-brown-5'}`}>
+    <section className={`border-b border-border ${bg === 'yellow' ? 'bg-accent' : 'bg-muted'}`}>
       <div className="mx-auto max-w-container-max-width px-container-padding">
         <div className="relative flex flex-col">
           {/* Sticky centered heading — overlays the image grid */}
           <div className="pointer-events-none absolute inset-0 z-10">
             <div className="sticky top-0 flex h-dvh flex-col items-center justify-center p-16">
               <div className="pointer-events-auto flex flex-col items-center gap-7 text-center">
-                <Star className="h-6 w-6 text-brown" />
+                <Star className="h-6 w-6 text-primary" />
 
                 <h2 className="max-w-[440px] text-h2">
                   <span className="font-display">Treatments For </span>
                   <span className="font-serif italic">Every Body</span>
                 </h2>
 
-                <p className="max-w-[448px] text-body-lg text-brown-70">
+                <p className="max-w-[448px] text-body-lg text-foreground-muted">
                   Explore therapies to guide you to serenity.
                 </p>
 
@@ -113,8 +113,8 @@ export function Treatments({ bg = 'brown-5' }: TreatmentsProps) {
                   alignSelf: 'alignSelf' in t ? t.alignSelf : undefined,
                 }}
               >
-                <div className="relative overflow-hidden rounded-max border border-brown-15">
-                  <div className="pointer-events-none absolute inset-0 z-10 bg-brown-25" />
+                <div className="relative overflow-hidden rounded-max border border-border">
+                  <div className="pointer-events-none absolute inset-0 z-10 bg-overlay" />
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={t.image}

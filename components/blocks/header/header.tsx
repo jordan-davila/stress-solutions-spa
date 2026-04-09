@@ -26,7 +26,7 @@ export function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 flex flex-col pt-5">
       {/* Top accent line */}
-      <div className="absolute inset-x-0 top-0 h-0.5 bg-brown" />
+      <div className="absolute inset-x-0 top-0 h-0.5 bg-primary" />
 
       {/* Outer centering wrapper */}
       <div className="flex justify-center px-container-padding">
@@ -35,7 +35,7 @@ export function Header() {
           className={[
             'flex w-full max-w-[680px] items-center justify-between gap-8 px-6 py-4 transition-all duration-300',
             scrolled
-              ? 'rounded-full border-[1.5px] border-brown-15 bg-yellow shadow-lg'
+              ? 'rounded-full border-[1.5px] border-border bg-accent shadow-lg'
               : 'border-[1.5px] border-transparent bg-transparent',
           ].join(' ')}
         >
@@ -45,7 +45,7 @@ export function Header() {
               <Link
                 key={link.label}
                 href={link.href}
-                className="text-body-sm font-medium tracking-[0.02em] text-brown uppercase transition-opacity hover:opacity-70"
+                className="text-body-sm font-medium tracking-[0.02em] text-primary uppercase transition-opacity hover:opacity-70"
               >
                 {link.label}
               </Link>
@@ -53,7 +53,7 @@ export function Header() {
           </div>
 
           {/* Logo */}
-          <Link href="/" className="font-display text-[24px] text-brown">
+          <Link href="/" className="font-display text-[24px] text-primary">
             Opalya.
           </Link>
 
@@ -63,7 +63,7 @@ export function Header() {
               <Link
                 key={link.label}
                 href={link.href}
-                className="text-body-sm font-medium tracking-[0.02em] text-brown uppercase transition-opacity hover:opacity-70"
+                className="text-body-sm font-medium tracking-[0.02em] text-primary uppercase transition-opacity hover:opacity-70"
               >
                 {link.label}
               </Link>

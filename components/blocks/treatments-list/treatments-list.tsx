@@ -169,7 +169,7 @@ export function TreatmentsList() {
                 key={cat.value}
                 onClick={() => setActiveCategory(cat.value)}
                 className={`flex cursor-pointer items-end gap-1 transition-colors ${
-                  activeCategory === cat.value ? 'text-brown' : 'text-brown-70 hover:text-brown'
+                  activeCategory === cat.value ? 'text-primary' : 'text-foreground-muted hover:text-primary'
                 }`}
               >
                 <span className="font-serif italic text-display-lg">
@@ -188,7 +188,7 @@ export function TreatmentsList() {
               <a
                 key={treatment.name}
                 href={`/treatments/${treatment.slug}`}
-                className="relative flex aspect-[4/3] flex-col overflow-hidden rounded-xl border border-brown-15 p-7 text-white"
+                className="relative flex aspect-[4/3] flex-col overflow-hidden rounded-xl border border-border p-7 text-background"
               >
                 <img
                   src={treatment.image}
@@ -199,7 +199,7 @@ export function TreatmentsList() {
 
                 {/* Badge */}
                 {treatment.popular && (
-                  <div className="relative z-[2] flex w-fit items-center gap-1.5 rounded-max bg-white px-2.5 py-1.5 text-brown">
+                  <div className="relative z-[2] flex w-fit items-center gap-1.5 rounded-max bg-background px-2.5 py-1.5 text-primary">
                     <Star className="h-2.5 w-2.5 shrink-0" />
                     <span className="text-eyebrow font-medium uppercase">Popular</span>
                   </div>
@@ -213,7 +213,7 @@ export function TreatmentsList() {
                     </h3>
                     <p className="text-body-sm">{treatment.description}</p>
                   </div>
-                  <div className="whitespace-nowrap rounded-max border border-yellow px-4 py-2.5 text-center">
+                  <div className="whitespace-nowrap rounded-max border border-accent px-4 py-2.5 text-center">
                     <span className="font-display text-body-xl">
                       ${treatment.price}/hour
                     </span>

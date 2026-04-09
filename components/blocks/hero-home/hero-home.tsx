@@ -32,7 +32,7 @@ function TickerLine() {
           key={index}
           src={image.src}
           alt={image.alt}
-          className="h-auto w-[240px] shrink-0 rounded-max border border-brown-15 object-cover"
+          className="h-auto w-[240px] shrink-0 rounded-max border border-border object-cover"
           style={{ aspectRatio: '2/3' }}
         />
       ))}
@@ -42,17 +42,17 @@ function TickerLine() {
 
 export function HeroHome() {
   return (
-    <section className="relative overflow-hidden bg-yellow pt-40 pb-16">
+    <section className="relative overflow-hidden bg-accent pt-40 pb-16">
       <div className="flex flex-col gap-20">
         {/* Copy block */}
         <div className="mx-auto max-w-container-max-width px-container-padding">
           <div className="flex flex-col items-center gap-5 text-center">
-            <h1 className="max-w-[560px] text-h1 text-brown">
+            <h1 className="max-w-[560px] text-h1 text-primary">
               Your Body{' '}
               <span className="font-serif italic">Deserves This</span>
             </h1>
 
-            <p className="text-body-xl text-brown">Book your massage today and feel the change.</p>
+            <p className="text-body-xl text-primary">Book your massage today and feel the change.</p>
 
             <Button asChild variant="brown">
               <Link href="/">Book Now</Link>

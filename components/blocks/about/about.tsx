@@ -107,7 +107,7 @@ export function About() {
                     </span>
                   </h2>
                 </div>
-                <p className="max-w-[320px] text-body-md text-brown-70">
+                <p className="max-w-[320px] text-body-md text-foreground-muted">
                   Opalya is your sanctuary. We provide expert treatments in a peaceful environment,
                   guiding you to relaxation.
                 </p>
@@ -122,13 +122,13 @@ export function About() {
             <div className="flex items-center justify-center">
               <div className="relative flex items-center justify-center">
                 {/* Large background circle */}
-                <div className="aspect-square w-[340px] rounded-full border border-brown-15 bg-brown-5 desktop:w-[440px]" />
+                <div className="aspect-square w-[340px] rounded-full border border-border bg-muted desktop:w-[440px]" />
 
                 {/* Small offset circle (bottom-right) */}
-                <div className="absolute -right-8 -bottom-8 aspect-square w-[180px] rounded-full border border-brown-25 desktop:w-[240px]" />
+                <div className="absolute -right-8 -bottom-8 aspect-square w-[180px] rounded-full border border-overlay desktop:w-[240px]" />
 
                 {/* Decorative star shape (top-left) */}
-                <div className="absolute top-0 left-0 flex h-16 w-16 items-center justify-center text-brown-15 desktop:h-32 desktop:w-32">
+                <div className="absolute top-0 left-0 flex h-16 w-16 items-center justify-center text-border desktop:h-32 desktop:w-32">
                   <svg width="100%" height="100%" viewBox="0 0 122 128" fill="none">
                     <path
                       d="M70.118 34.794L70.319 35.526L70.912 35.053L97.577 13.748L85.557 45.691L85.289 46.402L86.047 46.367L120.141 44.806L91.64 63.582L91.007 64L91.64 64.418L120.141 83.193L86.047 81.633L85.289 81.598L85.557 82.308L97.577 114.251L70.912 92.947L70.319 92.474L70.118 93.206L61.067 126.114L52.017 93.206L51.816 92.474L51.223 92.947L24.557 114.251L36.579 82.308L36.847 81.598L36.088 81.633L1.993 83.193L30.495 64.418L31.129 64L30.495 63.582L1.993 44.806L36.088 46.367L36.847 46.402L36.579 45.691L24.557 13.748L51.223 35.053L51.816 35.526L52.017 34.794L61.067 1.885L70.118 34.794Z"
@@ -139,7 +139,7 @@ export function About() {
                 </div>
 
                 {/* Image (absolute, centered on the circle) */}
-                <div className="absolute z-10 w-[200px] overflow-hidden rounded-xl border border-brown-15 desktop:w-[288px]">
+                <div className="absolute z-10 w-[200px] overflow-hidden rounded-xl border border-border desktop:w-[288px]">
                   <Image
                     src="https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68bff552f5dfce2aa59e9459_pexels-koolshooters-6628612.avif"
                     alt="Massage therapist massaging a person's back"
@@ -157,11 +157,11 @@ export function About() {
           <div className="grid grid-cols-2 gap-5 desktop:grid-cols-4">
             {STATS.map((stat) => (
               <div key={stat.label} className={`flex flex-col ${stat.offset}`}>
-                <div className="relative flex aspect-square w-full flex-col items-center justify-center gap-6 overflow-hidden rounded-m border border-brown-15 bg-brown-5 p-6 text-center">
+                <div className="relative flex aspect-square w-full flex-col items-center justify-center gap-6 overflow-hidden rounded-m border border-border bg-muted p-6 text-center">
                   {/* Top accent line */}
-                  <div className="absolute inset-x-0 top-0 h-0.5 bg-brown" />
+                  <div className="absolute inset-x-0 top-0 h-0.5 bg-primary" />
 
-                  <span className="text-brown-50">{stat.icon}</span>
+                  <span className="text-secondary">{stat.icon}</span>
 
                   <div className="flex flex-col gap-1.5">
                     <span className="font-serif text-display-lg italic">

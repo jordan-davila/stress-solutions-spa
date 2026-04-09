@@ -55,25 +55,25 @@ export function Timeline() {
             >
               {/* Star + Year (cols 1-3) */}
               <div className="flex items-center gap-4 desktop:col-span-3">
-                <div className="shrink-0 text-brown">
+                <div className="shrink-0 text-primary">
                   <Star className="h-8 w-8 shrink-0" />
                 </div>
-                <span className="font-serif text-display-lg italic text-brown">
+                <span className="font-serif text-display-lg italic text-primary">
                   {m.year}
                 </span>
               </div>
 
               {/* Title + Description (cols 4-8) */}
               <div className="flex flex-col gap-3 desktop:col-span-4 desktop:pt-1">
-                <h2 className="font-serif text-h3 italic text-brown">
+                <h2 className="font-serif text-h3 italic text-primary">
                   {m.title}
                 </h2>
-                <p className="max-w-[320px] text-body-lg text-brown-70">{m.description}</p>
+                <p className="max-w-[320px] text-body-lg text-foreground-muted">{m.description}</p>
               </div>
 
               {/* Image (cols 9-12) */}
               <div className="desktop:col-span-5">
-                <div className="overflow-hidden rounded-m border border-brown-15">
+                <div className="overflow-hidden rounded-m border border-border">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={m.image}

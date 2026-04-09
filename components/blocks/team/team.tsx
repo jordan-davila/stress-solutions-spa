@@ -41,15 +41,15 @@ const members = [
 
 export function Team() {
   return (
-    <section className="bg-white py-40">
+    <section className="bg-background py-40">
       <div className="mx-auto max-w-container-max-width px-container-padding">
         {/* Section heading */}
         <div className="mb-16 flex flex-col items-center gap-3 text-center">
           <Star className="h-3.5 w-3.5 shrink-0" />
-          <p className="text-eyebrow font-medium uppercase tracking-wider text-brown-70">
+          <p className="text-eyebrow font-medium uppercase tracking-wider text-foreground-muted">
             Our Team
           </p>
-          <h2 className="text-h2 text-brown">
+          <h2 className="text-h2 text-primary">
             <span className="font-display">
               The People{' '}
             </span>
@@ -64,18 +64,18 @@ export function Team() {
           {members.map((member, index) => (
             <div
               key={index}
-              className="flex flex-col overflow-hidden rounded-xl border border-brown-15 bg-brown-5"
+              className="flex flex-col overflow-hidden rounded-xl border border-border bg-muted"
             >
               <img
                 src={member.image}
                 alt={member.name}
-                className="aspect-square w-full border-b border-brown-15 object-cover"
+                className="aspect-square w-full border-b border-border object-cover"
               />
               <div className="flex flex-col gap-1.5 px-8 py-6 pb-8 text-center">
-                <h3 className="font-display text-h3 text-brown">
+                <h3 className="font-display text-h3 text-primary">
                   {member.name}
                 </h3>
-                <div className="text-body-sm font-medium uppercase text-brown-70">
+                <div className="text-body-sm font-medium uppercase text-foreground-muted">
                   {member.position}
                 </div>
               </div>

@@ -17,7 +17,7 @@ export function Offer() {
       <div className="relative z-10 mx-auto max-w-container-max-width px-container-padding">
         <div className="flex flex-col items-center">
           {/* Pill-shaped white card */}
-          <div className="flex w-full max-w-[600px] flex-col items-center gap-7 rounded-max bg-white px-8 py-16 text-center">
+          <div className="flex w-full max-w-[600px] flex-col items-center gap-7 rounded-max bg-background px-8 py-16 text-center">
             <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">Special Offer</p>
 
             <div className="flex flex-col items-center gap-5">

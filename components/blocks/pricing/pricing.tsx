@@ -35,9 +35,9 @@ const TIERS: PricingTier[] = [
 
 function PricingCard({ tier }: { tier: PricingTier }) {
   return (
-    <div className="flex flex-col overflow-hidden rounded-m border border-brown-15 bg-brown-5">
+    <div className="flex flex-col overflow-hidden rounded-m border border-border bg-muted">
       {/* Top section */}
-      <div className="flex flex-col gap-6 border-b border-brown-15 p-8">
+      <div className="flex flex-col gap-6 border-b border-border p-8">
         <div className="flex items-start justify-between">
           <div className="flex flex-col gap-2">
             <h3 className="font-serif text-h3 italic">{tier.name}</h3>
@@ -46,7 +46,7 @@ function PricingCard({ tier }: { tier: PricingTier }) {
               <span className="text-body-xl font-medium opacity-50">/month</span>
             </div>
           </div>
-          <span className="rounded-full border border-brown-15 px-3 py-1 text-eyebrow font-medium tracking-[0.02em] uppercase">
+          <span className="rounded-full border border-border px-3 py-1 text-eyebrow font-medium tracking-[0.02em] uppercase">
             {tier.badge}
           </span>
         </div>
@@ -59,7 +59,7 @@ function PricingCard({ tier }: { tier: PricingTier }) {
       {/* Benefits section */}
       <div className="flex flex-col gap-6 p-8">
         <div className="flex flex-col gap-3">
-          <p className="text-eyebrow font-medium tracking-[0.02em] text-brown-50 uppercase">
+          <p className="text-eyebrow font-medium tracking-[0.02em] text-secondary uppercase">
             Includes:
           </p>
           <div className="flex flex-col gap-2">
@@ -72,7 +72,7 @@ function PricingCard({ tier }: { tier: PricingTier }) {
         </div>
 
         <div className="flex flex-col gap-3">
-          <p className="text-eyebrow font-medium tracking-[0.02em] text-brown-50 uppercase">
+          <p className="text-eyebrow font-medium tracking-[0.02em] text-secondary uppercase">
             Exclusive Add-ons:
           </p>
           <div className="flex flex-col gap-2">

@@ -11,13 +11,13 @@ export type ButtonProps = React.ComponentProps<'button'> &
   }
 
 const buttonVariants = cva(
-  'inline-flex items-center gap-5 rounded-max border-[1.5px] border-brown px-6 py-[19px] text-body-sm font-medium uppercase transition-colors',
+  'inline-flex items-center gap-5 rounded-max border-[1.5px] border-primary px-6 py-[19px] text-body-sm font-medium uppercase transition-colors',
   {
     variants: {
       variant: {
-        brown: 'bg-brown text-white hover:bg-transparent hover:text-brown',
-        yellow: 'bg-yellow text-brown hover:bg-brown hover:text-white',
-        outline: 'bg-transparent text-brown hover:bg-brown hover:text-white',
+        brown: 'bg-primary text-background hover:bg-transparent hover:text-primary',
+        yellow: 'bg-accent text-primary hover:bg-primary hover:text-background',
+        outline: 'bg-transparent text-primary hover:bg-primary hover:text-background',
       },
     },
     defaultVariants: {
