@@ -1,0 +1,32 @@
+@layer utilities {
+  .ui-container {
+    width: 100%;
+    max-width: var(--spacing-container-max-width);
+    padding-inline: var(--spacing-container-padding);
+    margin-inline: auto;
+  }
+
+  .h-navigation {
+    height: var(--spacing-navigation-height);
+  }
+
+  .x-center {
+    left: 50%;
+    --tw-translate-x: -50%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+
+  .y-center {
+    top: 50%;
+    --tw-translate-y: -50%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+
+  .xy-center {
+    left: 50%;
+    top: 50%;
+    --tw-translate-x: -50%;
+    --tw-translate-y: -50%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+}

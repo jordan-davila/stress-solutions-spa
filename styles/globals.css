@@ -1,0 +1,10 @@
+/* Tailwind */
+@import 'tailwindcss';
+
+/* Theme */
+@import './theme.css';
+
+/* Layers */
+@import './base.css';
+@import './components.css';
+@import './utilities.css';

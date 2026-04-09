@@ -1,0 +1,92 @@
+@theme {
+  /* Font Families */
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+
+  /* Brand Colors */
+  --color-white: #fffbef;
+  --color-brown: #5f471d;
+  --color-yellow: #ffdea3;
+  --color-brown-5: #5f471d0d;
+  --color-brown-10: #5f471d1a;
+  --color-brown-15: #5f471d26;
+  --color-brown-25: #5f471d40;
+  --color-brown-50: #5f471d80;
+  --color-brown-70: #5f471db3;
+  --color-yellow-70: #ffdea3b3;
+
+  /* Breakpoints */
+  --breakpoint-desktop: 64rem; /* 1024px */
+
+  /* Layout */
+  --spacing-container-padding: 2rem; /* 32px mobile */
+  --spacing-container-max-width: 95.5rem; /* 1528px */
+  --spacing-navigation-height: 5rem;
+  --spacing-section-padding: 10rem; /* 160px */
+
+  /* Radii */
+  --radius-max: 62.5rem; /* 1000px — pills, arch images */
+  --radius-xl: 2.5rem; /* 40px — gallery cards */
+  --radius-m: 1.25rem; /* 20px — pricing/testimonial cards */
+  --radius-s: 0.75rem; /* 12px */
+
+  /* Typography — Mobile-first */
+
+  /* Headings (Federo) */
+  --text-h1: 2.75rem; /* 44px */
+  --text-h1--line-height: 1.12;
+  --text-h1--letter-spacing: -0.02em;
+  --text-h2: 2.25rem; /* 36px */
+  --text-h2--line-height: 1.12;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h3: 1.5rem; /* 24px */
+  --text-h3--line-height: 1.12;
+  --text-h3--letter-spacing: -0.02em;
+  --text-h4: 1.25rem; /* 20px */
+  --text-h4--line-height: 1.24;
+  --text-h4--letter-spacing: 0;
+
+  /* Body (Funnel Sans) */
+  --text-body-xl: 1.25rem; /* 20px */
+  --text-body-xl--line-height: 1.32;
+  --text-body-xl--letter-spacing: 0;
+  --text-body-lg: 1.125rem; /* 18px */
+  --text-body-lg--line-height: 1.24;
+  --text-body-lg--letter-spacing: 0;
+  --text-body-md: 1rem; /* 16px */
+  --text-body-md--line-height: 1.24;
+  --text-body-md--letter-spacing: 0;
+  --text-body-sm: 0.875rem; /* 14px */
+  --text-body-sm--line-height: 1.24;
+  --text-body-sm--letter-spacing: 0;
+
+  /* Display (Libre Caslon Text) */
+  --text-display-xl: 4.5rem; /* 72px */
+  --text-display-xl--line-height: 1.12;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-lg: 3rem; /* 48px */
+  --text-display-lg--line-height: 1.12;
+  --text-display-lg--letter-spacing: -0.02em;
+
+  /* CTA */
+  --text-cta-lg: 1.125rem; /* 18px */
+  --text-cta-lg--line-height: 1;
+  --text-cta-lg--letter-spacing: 0.01em;
+
+  /* Eyebrow */
+  --text-eyebrow: 0.75rem; /* 12px */
+  --text-eyebrow--line-height: 1.12;
+  --text-eyebrow--letter-spacing: 0.02em;
+}
+
+@variant desktop {
+  :root {
+    --spacing-container-padding: 4rem; /* 64px */
+
+    /* Typography — Desktop overrides */
+    --text-h1: 5rem; /* 80px */
+    --text-h2: 4rem; /* 64px */
+    --text-h3: 2.5rem; /* 40px */
+    --text-h4: 1.5rem; /* 24px */
+  }
+}

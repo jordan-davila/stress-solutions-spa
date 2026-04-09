@@ -1,0 +1,16 @@
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-white text-brown;
+    font-family: var(--font-sans);
+  }
+}
