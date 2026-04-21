@@ -1,4 +1,5 @@
 export { Arrow } from './arrow'
+export { Cart } from './cart'
 export { Check } from './check'
 export { ChevronRightIcon } from './chevron-right'
 export { CloseIcon } from './close'
