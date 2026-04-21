@@ -47,12 +47,14 @@ export function HeroHome() {
         {/* Copy block */}
         <div className="mx-auto max-w-container-max-width px-container-padding">
           <div className="flex flex-col items-center gap-5 text-center">
-            <h1 className="max-w-[560px] text-h1 text-primary">
-              Your Body{' '}
-              <span className="font-serif italic">Deserves This</span>
+            <h1 className="max-w-[640px] text-h1 text-primary">
+              <span className="font-display">Healing Body,</span>{' '}
+              <span className="font-serif italic">Mind And Spirit</span>
             </h1>
 
-            <p className="text-body-xl text-primary">Book your massage today and feel the change.</p>
+            <p className="max-w-96 text-body-xl text-primary">
+              Relax with a rejuvenating massage, release stress and renew your energy today!
+            </p>
 
             <Button asChild variant="brown">
               <Link href="/">Book Now</Link>

@@ -12,33 +12,60 @@ export function Footer() {
             <div className="flex flex-col gap-3">
               <div className="text-body-sm font-medium uppercase">Menu</div>
               <div className="flex flex-col gap-0.5">
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <Link
+                  href="/treatments"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <span className="font-display text-body-xl leading-tight">Treatments</span>
                 </Link>
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
-                  <span className="font-display text-body-xl leading-tight">Pricing</span>
-                </Link>
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <Link
+                  href="/about"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <span className="font-display text-body-xl leading-tight">About</span>
                 </Link>
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <Link
+                  href="/"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
+                  <span className="font-display text-body-xl leading-tight">Packages</span>
+                </Link>
+                <Link
+                  href="/"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <span className="font-display text-body-xl leading-tight">Contact</span>
                 </Link>
               </div>
             </div>
 
-            {/* Column 2 — Treatments */}
+            {/* Column 2 — Services */}
             <div className="flex flex-col gap-3">
-              <div className="text-body-sm font-medium uppercase">Treatments</div>
+              <div className="text-body-sm font-medium uppercase">Services</div>
               <div className="flex flex-col gap-0.5">
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
-                  <span className="font-display text-body-xl leading-tight">Massage Therapies</span>
-                </Link>
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <Link
+                  href="/"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <span className="font-display text-body-xl leading-tight">Body Treatments</span>
                 </Link>
-                <Link href="/" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
-                  <span className="font-display text-body-xl leading-tight">Facial Treatments</span>
+                <Link
+                  href="/"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
+                  <span className="font-display text-body-xl leading-tight">Massages</span>
+                </Link>
+                <Link
+                  href="/"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
+                  <span className="font-display text-body-xl leading-tight">Facials</span>
+                </Link>
+                <Link
+                  href="/"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
+                  <span className="font-display text-body-xl leading-tight">Waxing</span>
                 </Link>
               </div>
             </div>
@@ -47,19 +74,34 @@ export function Footer() {
             <div className="flex flex-col gap-3">
               <div className="text-body-sm font-medium uppercase">Information</div>
               <div className="flex flex-col gap-0.5">
-                <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <a
+                  href="https://www.google.com/maps/search/916+Somerset+St+Watchung+NJ+07069"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <MapPin className="mt-1 shrink-0" />
                   <span className="font-display text-body-xl leading-tight">
-                    165 N Front St,<br />Columbus, OH
+                    916 Somerset St 2nd flr,
+                    <br />
+                    Watchung, NJ 07069
                   </span>
                 </a>
-                <a href="tel:+16145550199" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <a
+                  href="tel:+19087545999"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <Phone className="mt-1 shrink-0" />
-                  <span className="font-display text-body-xl leading-tight">+1 (614) 555-0199</span>
+                  <span className="font-display text-body-xl leading-tight">+1 908 754 5999</span>
                 </a>
-                <a href="mailto:info@opalya.com?subject=Hello!" className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted">
+                <a
+                  href="mailto:bookingssolutionsspa@gmail.com"
+                  className="flex items-start gap-2 py-1 text-accent transition-colors hover:text-accent-muted"
+                >
                   <Envelope className="mt-1 shrink-0" />
-                  <span className="font-display text-body-xl leading-tight">info@opalya.com</span>
+                  <span className="font-display text-body-xl leading-tight">
+                    bookingssolutionsspa@gmail.com
+                  </span>
                 </a>
               </div>
             </div>
@@ -69,21 +111,18 @@ export function Footer() {
           <div className="flex flex-col gap-6">
             {/* Large logo */}
             <div className="font-display text-[clamp(3rem,8vw,6rem)] leading-none text-background">
-              Opalya.
+              Stress Solutions Spa.
             </div>
 
             {/* Legal row */}
             <div className="flex flex-col items-start justify-between gap-4 desktop:flex-row desktop:items-center">
               <div className="flex items-center gap-8">
-                <Link href="/" className="text-eyebrow font-medium tracking-[0.02em] uppercase transition-colors hover:text-accent">
+                <Link
+                  href="/"
+                  className="text-eyebrow font-medium tracking-[0.02em] uppercase transition-colors hover:text-accent"
+                >
                   Licenses
                 </Link>
-                <a href="https://webflow.com/templates/designers/nutsdev" target="_blank" rel="noopener noreferrer" className="text-eyebrow font-medium tracking-[0.02em] uppercase transition-colors hover:text-accent">
-                  Our Templates
-                </a>
-                <a href="https://www.nutsdev.com/" target="_blank" rel="noopener noreferrer" className="text-eyebrow font-medium tracking-[0.02em] uppercase transition-colors hover:text-accent">
-                  NutsDev
-                </a>
               </div>
               <div className="text-eyebrow font-medium tracking-[0.02em] uppercase">
                 &copy; 2025, All Rights Reserved

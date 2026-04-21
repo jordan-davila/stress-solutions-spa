@@ -11,35 +11,35 @@ const leftColumn: FaqItem[] = [
   {
     question: 'How do I book an appointment?',
     answer:
-      'You can easily book through our online form or call us directly to reserve your spot. Walk-ins are welcome, but availability cannot be guaranteed.',
+      'You can book online through our website, call us at +1 908 754 5999, or text us. Walk-ins are welcome but appointments are recommended.',
   },
   {
-    question: 'Do I need to arrive earlier?',
+    question: 'What should I expect on my first visit?',
     answer:
-      'We recommend arriving about 10\u201315 minutes before your appointment to check in, unwind, and relax before your treatment begins.',
+      'Arrive 10\u201315 minutes early to complete a brief health form. Your therapist will discuss your needs and customize your treatment.',
   },
   {
-    question: 'Can I choose my therapist?',
+    question: 'Do you offer couples massages?',
     answer:
-      'Yes. You may request either a male or female therapist when booking, and we\u2019ll always do our best to accommodate your preference.',
+      'Yes! We have a dedicated couples room. Book a couples massage for a shared relaxation experience with a partner or friend.',
   },
 ]
 
 const rightColumn: FaqItem[] = [
   {
-    question: 'What if I cancel or reschedule?',
+    question: 'What is your cancellation policy?',
     answer:
-      'Please notify us 24 hours in advance if you need to change or cancel your appointment, so we can adjust our schedule and help avoid fees.',
+      'Please provide at least 24 hours notice for cancellations or reschedules to avoid a cancellation fee.',
   },
   {
-    question: 'Do you also offer gift cards?',
+    question: 'Do you sell gift cards?',
     answer:
-      'Yes! Gift cards are available online and in-store \u2013 perfect for birthdays, holidays, special occasions, or simply treating someone you love.',
+      'Yes! Gift cards are available in any amount online or in-store. They make the perfect gift for any occasion.',
   },
   {
-    question: 'Do you accept insurance or HSA?',
+    question: 'Where are you located?',
     answer:
-      'While we do not bill insurance directly, clients can use HSA or FSA cards for qualifying massage services, depending on their plan and coverage.',
+      'We are on the 2nd floor of 916 Somerset Street in Watchung, NJ 07069. Free parking is available.',
   },
 ]
 

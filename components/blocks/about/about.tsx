@@ -21,8 +21,8 @@ const STATS = [
         <line x1="15" y1="9" x2="15.01" y2="9" />
       </svg>
     ),
-    value: '12K+',
-    label: 'Satisfied Clients',
+    value: '24K+',
+    label: 'Massages',
     offset: 'pt-0',
   },
   {
@@ -40,8 +40,8 @@ const STATS = [
         <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
       </svg>
     ),
-    value: '10+',
-    label: 'Years of Service',
+    value: '20+',
+    label: 'Years of Experience',
     offset: 'pt-16',
   },
   {
@@ -59,7 +59,7 @@ const STATS = [
         <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
       </svg>
     ),
-    value: '4.97',
+    value: '4.9',
     label: 'Average Rating',
     offset: 'pt-32',
   },
@@ -78,8 +78,8 @@ const STATS = [
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
       </svg>
     ),
-    value: '12',
-    label: 'Unique Therapies',
+    value: '127+',
+    label: 'Google Reviews',
     offset: 'pt-48',
   },
 ]
@@ -88,33 +88,28 @@ export function About() {
   return (
     <section className="py-40">
       <div className="mx-auto max-w-container-max-width px-container-padding">
-        <div className="flex flex-col gap-5">
+        <div className="flex flex-col gap-24">
           {/* Top: 2-column grid — heading left, image right */}
           <div className="grid grid-cols-1 gap-10 desktop:grid-cols-2 desktop:gap-5">
             {/* LEFT: heading + description + CTA */}
             <div className="flex flex-col items-start gap-7">
               <div className="flex flex-col gap-4">
                 <div className="flex flex-col gap-3">
-                  <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">
-                    Our Essence
-                  </p>
+                  <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">About Us</p>
                   <h2 className="max-w-[440px] text-h2">
-                    <span className="font-display">
-                      The Story Behind{' '}
-                    </span>
-                    <span className="font-serif italic">
-                      Your Serenity
-                    </span>
+                    <span className="font-display">20 Years of </span>
+                    <span className="font-serif italic">Wellness Excellence</span>
                   </h2>
                 </div>
                 <p className="max-w-[320px] text-body-md text-foreground-muted">
-                  Opalya is your sanctuary. We provide expert treatments in a peaceful environment,
-                  guiding you to relaxation.
+                  Discover a haven of serenity and rejuvenation at our spa. With a wide range of
+                  therapeutic massages, facial and body treatments, we provide a unique wellness
+                  experience.
                 </p>
               </div>
 
               <Button asChild variant="brown">
-                <Link href="/about">About Opalya</Link>
+                <Link href="/about">Learn More</Link>
               </Button>
             </div>
 
@@ -164,9 +159,7 @@ export function About() {
                   <span className="text-secondary">{stat.icon}</span>
 
                   <div className="flex flex-col gap-1.5">
-                    <span className="font-serif text-display-lg italic">
-                      {stat.value}
-                    </span>
+                    <span className="font-serif text-display-lg italic">{stat.value}</span>
                     <span className="text-body-sm font-medium">{stat.label}</span>
                   </div>
                 </div>

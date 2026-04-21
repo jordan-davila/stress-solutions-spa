@@ -3,49 +3,54 @@ import { Button } from '@ui/components'
 
 const LEFT_REVIEWS = [
   {
-    name: 'Sarah M.',
-    treatment: 'Signature Massage',
-    quote: 'I have never felt so relaxed, Opalya is a true and peaceful sanctuary.',
-  },
-  {
-    name: 'Jessica L.',
-    treatment: 'Hot Stone Therapy',
-    quote: 'The hot stone therapy was pure bliss and a perfect way to unwind.',
-  },
-  {
-    name: 'Lisa H.',
-    treatment: 'Mechanical Massage',
-    quote: 'My new favorite place!',
-  },
-  {
-    name: 'John C.',
+    name: 'Nancy G.',
     treatment: 'Swedish Massage',
+    quote: 'Betsy is wonderful!',
+  },
+  {
+    name: 'Maria S.',
+    treatment: 'Deep Tissue',
     quote:
-      "The therapist's expertise and their personal touch truly make Opalya a sanctuary so special.",
+      "Best massage I've ever had. The therapists really know what they're doing. I always leave feeling amazing.",
+  },
+  {
+    name: 'Jennifer K.',
+    treatment: 'Hot Stone Therapy',
+    quote:
+      'A truly relaxing experience. The hot stone massage was incredible, and the staff made me feel so welcome.',
+  },
+  {
+    name: 'Lisa M.',
+    treatment: 'European Facial',
+    quote:
+      'My skin has never looked better! The facial was so soothing and my skin glows now.',
   },
 ] as const
 
 const RIGHT_REVIEWS = [
   {
-    name: 'Mark T.',
-    treatment: 'Therapeutic Deep Tissue',
+    name: 'Alex K.',
+    treatment: 'Couples Massage',
     quote:
-      'My deep tissue massage was exactly what I needed \u2013 I feel completely relieved of all tension.',
+      'Great experience overall. The atmosphere is really calming and the massage was very professional.',
   },
   {
-    name: 'Emily R.',
-    treatment: 'Hydrating Facial',
-    quote: 'My skin has never looked better after the hydrating facial treatment.',
+    name: 'Robert P.',
+    treatment: 'Ashiatsu Massage',
+    quote:
+      "I've been coming here for years. The Ashiatsu massage is unlike anything else. Highly recommend!",
   },
   {
-    name: 'Michael B.',
-    treatment: 'Couples Retreat',
-    quote: 'You truly live up to the name, this is a place of complete serenity.',
+    name: 'Sandra T.',
+    treatment: 'Body Wrap',
+    quote:
+      'The body wrap treatment was amazing. I felt lighter and more energized afterwards.',
   },
   {
-    name: 'Grace F.',
-    treatment: 'Hot Stone Therapy',
-    quote: 'Every detail is designed to make you feel calm and cared for.',
+    name: 'Michelle D.',
+    treatment: 'Maternity Massage',
+    quote:
+      'As a mom-to-be, this massage was exactly what I needed. So gentle and relaxing.',
   },
 ] as const
 
@@ -75,19 +80,19 @@ export function Testimonials() {
               <div className="flex flex-col gap-4">
                 <div className="flex flex-col gap-3">
                   <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">
-                    Testimonials
+                    Client Reviews
                   </p>
                   <h2 className="text-h2">
-                    <span className="font-display">Your Stories </span>
+                    <span className="font-display">What Our Clients </span>
                     <span className="font-serif italic">
-                      of Well-being
+                      Are Saying
                     </span>
                   </h2>
                 </div>
               </div>
 
               <Button asChild variant="yellow">
-                <Link href="/testimonials">View All</Link>
+                <Link href="/testimonials">View All Reviews</Link>
               </Button>
             </div>
           </div>

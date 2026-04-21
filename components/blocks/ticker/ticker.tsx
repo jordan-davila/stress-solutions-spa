@@ -1,10 +1,10 @@
 const items = [
-  '165 N Front St, Columbus, OH',
-  'Mon-Sat: 10 AM - 6 PM',
-  '165 N Front St, Columbus, OH',
-  'Mon-Sat: 10 AM - 6 PM',
-  '165 N Front St, Columbus, OH',
-  'Mon-Sat: 10 AM - 6 PM',
+  '916 Somerset St 2nd flr, Watchung, NJ 07069',
+  'Tues–Fri: 9 AM – 7 PM · Sat: 9 AM – 5 PM',
+  '916 Somerset St 2nd flr, Watchung, NJ 07069',
+  'Tues–Fri: 9 AM – 7 PM · Sat: 9 AM – 5 PM',
+  '916 Somerset St 2nd flr, Watchung, NJ 07069',
+  'Tues–Fri: 9 AM – 7 PM · Sat: 9 AM – 5 PM',
 ]
 
 function TickerContent() {

@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 
 export const siteMetadata: Metadata = {
   title: {
-    default: 'Opalya',
-    template: '%s | Opalya',
+    default: 'Stress Solutions Spa',
+    template: '%s | Stress Solutions Spa',
   },
-  description: 'Your sanctuary for expert massage treatments and wellness.',
+  description: 'Spa, massage & beauty center in Watchung, NJ. 20+ years of experience in therapeutic massages, facials, and body treatments.',
 }

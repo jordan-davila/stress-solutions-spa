@@ -6,119 +6,107 @@ import { Ticker } from '@blocks/ticker'
 import { Offer } from '@blocks/offer'
 
 const treatments: Record<string, TreatmentData> = {
-  'signature-massage': {
-    name: 'Signature Massage',
-    description: 'A full-body massage to relax and refresh.',
+  'ashiatsu-massage': {
+    name: 'Ashiatsu Massage',
+    description: 'Deep pressure using feet for chronic tension relief.',
     category: 'Massage',
-    price: 99,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c150c91684db907b4ccfb0_Signature%20Massage.jpg',
+    price: 85,
+    image: '/images/treatments/ashiatsu-massage.webp',
     overview: '',
   },
   'swedish-massage': {
     name: 'Swedish Massage',
-    description: 'A gentle massage to relax your body.',
+    description: 'Gentle full-body massage to relax and refresh.',
     category: 'Massage',
-    price: 89,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c15088e1073493d3acc740_Swedish%20Massage.jpg',
+    price: 115,
+    image: '/images/treatments/swedish-massage.jpg',
     overview: '',
   },
-  'therapeutic-deep-tissue': {
-    name: 'Therapeutic Deep Tissue',
-    description: 'A firm massage to ease deep muscle tension.',
+  'deep-tissue-massage': {
+    name: 'Deep Tissue Massage',
+    description: 'Firm pressure targeting deep muscle tension.',
     category: 'Massage',
-    price: 109,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c15047fdf0b6317386f3e8_Therapeutic%20Deep%20Tissue.jpg',
+    price: 130,
+    image: '/images/treatments/deep-tissue-massage.jpg',
     overview: '',
   },
-  'hot-stone-therapy': {
-    name: 'Hot Stone Therapy',
+  'hot-stone-massage': {
+    name: 'Hot Stone Massage',
     description: 'Warm stones melt away stress and tension.',
     category: 'Massage',
-    price: 129,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c1501228b5dd1a634b1433_Hot%20Stone%20Therapy.jpg',
+    price: 155,
+    image: '/images/treatments/hot-stone-massage.jpg',
     overview: '',
   },
-  'prenatal-massage': {
-    name: 'Prenatal Massage',
+  'maternity-massage': {
+    name: 'Maternity Massage',
     description: 'Gentle relief designed for mothers-to-be.',
     category: 'Massage',
-    price: 99,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14fca6c8460cdb8a80e02_Prenatal%20Massage.jpg',
+    price: 120,
+    image: '/images/treatments/maternity-massage.webp',
     overview: '',
   },
-  'couples-retreat': {
-    name: 'Couples Retreat',
-    description: 'A shared massage experience for two.',
+  'cupping-massage': {
+    name: 'Cupping Massage',
+    description: 'Suction therapy to improve circulation and relieve pain.',
     category: 'Massage',
-    price: 199,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14f911e240ac0f386a4e6_Couples%20Retreat.jpg',
+    price: 40,
+    image: '/images/treatments/cupping-massage.webp',
     overview: '',
   },
-  'detoxifying-body-wrap': {
-    name: 'Detoxifying Body Wrap',
-    description: 'A cleansing wrap that purifies and refreshes.',
+  'detox-seaweed-wrap': {
+    name: 'Detox Seaweed Body Wrap',
+    description: 'A cleansing wrap that purifies and detoxifies.',
     category: 'Body',
-    price: 119,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14f57424a004b76309cfa_Detoxifying%20Body%20Wrap.jpg',
+    price: 95,
+    image: '/images/treatments/detox-seaweed-wrap.jpg',
     overview: '',
   },
-  'mechanical-massage': {
-    name: 'Mechanical Massage',
-    description: 'A massage with advanced technology.',
+  'scrub-wrap-combo': {
+    name: 'Scrub and Wrap Combo',
+    description: 'Exfoliation plus detox wrap for total renewal.',
     category: 'Body',
-    price: 89,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14f1f39c82c39abfdfd6e_Mechanical%20Massage.jpg',
+    price: 155,
+    image: '/images/treatments/scrub-wrap-combo.jpg',
     overview: '',
   },
-  'head-foot-therapy': {
-    name: 'Head & Foot Therapy',
-    description: 'Gentle relief for tired feet and a calm mind.',
+  'seasonal-body-scrub': {
+    name: 'Seasonal Body Scrub',
+    description: 'Refresh your skin with a seasonal exfoliation.',
     category: 'Body',
-    price: 89,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14ebd7aeef1fd25480fa7_Head%20%26%20Foot%C2%A0Therapy.jpg',
+    price: 95,
+    image: '/images/treatments/seasonal-body-scrub.jpg',
     overview: '',
   },
-  'signature-facial': {
-    name: 'Signature Facial',
-    description: 'A classic facial to cleanse and hydrate.',
+  'european-facial': {
+    name: 'European Facial',
+    description: 'Classic facial to cleanse, hydrate, and protect.',
     category: 'Facial',
-    price: 109,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14e245c125270306691fa_Signature%20Facial.jpg',
+    price: 100,
+    image: '/images/treatments/european-facial.jpg',
     overview: '',
   },
-  'hydrating-facial': {
-    name: 'Hydrating Facial',
-    description: 'Deep moisture for a healthy, dewy glow.',
+  'collagen-facial': {
+    name: 'Collagen Facial',
+    description: 'Anti-aging treatment to firm and rejuvenate skin.',
+    category: 'Facial',
+    price: 150,
+    image: '/images/treatments/collagen-facial.jpg',
+    overview: '',
+  },
+  'chocolate-cherry-facial': {
+    name: 'Chocolate Cherry Facial',
+    description: 'Antioxidant-rich facial for a radiant glow.',
     category: 'Facial',
     price: 99,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14df4c6ec581a3a0c3236_Hydrating%20Facial.jpg',
-    overview: '',
-  },
-  'anti-aging-facial': {
-    name: 'Anti-Aging Facial',
-    description: 'Turn back time with our premium treatment.',
-    category: 'Facial',
-    price: 199,
-    image:
-      'https://cdn.prod.website-files.com/68c14d6eda62e7772e198c29/68c14da2db3618b102362467_Anti-Aging%20Facial.jpg',
+    image: '/images/treatments/chocolate-cherry-facial.jpg',
     overview: '',
   },
 }
 
 // Populate overview text for all treatments
 for (const [, treatment] of Object.entries(treatments)) {
-  treatment.overview = `The ${treatment.name} is a full-body experience designed to relax, refresh, and restore lasting balance and harmony. Blending soothing techniques with personalized pressure and care, it gently melts away tension while calming both the body and the mind. Perfect for anyone seeking an escape, this treatment promotes circulation, eases stress, and leaves you feeling deeply renewed.`
+  treatment.overview = `Experience the ${treatment.name} at Stress Solutions Spa. Our expert therapists use specialized techniques to help you relax, relieve tension, and restore balance. Each session is tailored to your individual needs for the ultimate wellness experience.`
 }
 
 export function generateStaticParams() {

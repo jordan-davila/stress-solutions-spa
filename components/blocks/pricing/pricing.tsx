@@ -4,6 +4,7 @@ import { Button } from '@ui/components'
 type PricingTier = {
   name: string
   price: number
+  duration: string
   badge: string
   includes: string[]
   addOns: string[]
@@ -11,25 +12,28 @@ type PricingTier = {
 
 const TIERS: PricingTier[] = [
   {
-    name: 'Serenity',
-    price: 349,
+    name: 'Spa Sampler',
+    price: 145,
+    duration: '60 min',
     badge: 'Popular',
-    includes: ['x1 Signature Massage', 'x2 Swedish Massage', 'x1 Therapeutic Deep Tissue'],
-    addOns: ['10% off all additional services', 'Free aromatherapy included'],
+    includes: ['Swedish Massage (30 min)', 'Mini Facial Express (30 min)'],
+    addOns: ['Aromatherapy upgrade available', 'Complimentary herbal tea'],
   },
   {
-    name: 'Oasis',
-    price: 649,
+    name: 'The Getaway',
+    price: 240,
+    duration: '120 min',
     badge: 'Popular',
-    includes: ['x2 Signature Massage', 'x2 Hot Stone Therapy', 'x3 Mechanical Massage'],
-    addOns: ['15% off all additional services', '20% off all retail products'],
+    includes: ['Deep Tissue Massage (60 min)', 'European Facial (60 min)'],
+    addOns: ['Hot stone upgrade available', '10% off next visit'],
   },
   {
-    name: 'Radiance',
-    price: 749,
+    name: 'The Rejuvenate',
+    price: 350,
+    duration: '150 min',
     badge: 'Popular',
-    includes: ['x3 Signature Massage', 'x3 Hot Stone Therapy', 'x3 Therapeutic Deep Tissue'],
-    addOns: ['20% off all additional services', '25% off all retail products'],
+    includes: ['Hot Stone Massage (60 min)', 'Collagen Facial (60 min)', 'Seasonal Body Scrub (30 min)'],
+    addOns: ['15% off all additional services', 'Priority booking'],
   },
 ]
 
@@ -43,7 +47,7 @@ function PricingCard({ tier }: { tier: PricingTier }) {
             <h3 className="font-serif text-h3 italic">{tier.name}</h3>
             <div className="flex items-baseline gap-1">
               <span className="text-body-xl font-medium">${tier.price}</span>
-              <span className="text-body-xl font-medium opacity-50">/month</span>
+              <span className="text-body-xl font-medium opacity-50">/{tier.duration}</span>
             </div>
           </div>
           <span className="rounded-full border border-border px-3 py-1 text-eyebrow font-medium tracking-[0.02em] uppercase">
@@ -52,7 +56,7 @@ function PricingCard({ tier }: { tier: PricingTier }) {
         </div>
 
         <Button asChild variant="brown" className="w-full justify-center">
-          <Link href="/membership">Become a Member</Link>
+          <Link href="/membership">View Package</Link>
         </Button>
       </div>
 
@@ -98,11 +102,11 @@ export function Pricing() {
             <div className="flex flex-col items-start gap-4">
               <div className="flex flex-col items-start gap-3">
                 <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">
-                  Memberships
+                  Spa Packages
                 </p>
                 <h2 className="max-w-[440px] text-h2">
-                  <span className="font-display">The Opalya </span>
-                  <span className="font-serif italic">Wellness Club</span>
+                  <span className="font-display">Relax &amp; </span>
+                  <span className="font-serif italic">Rejuvenate</span>
                 </h2>
               </div>
             </div>

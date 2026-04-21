@@ -18,14 +18,14 @@ export function Offer() {
         <div className="flex flex-col items-center">
           {/* Pill-shaped white card */}
           <div className="flex w-full max-w-[600px] flex-col items-center gap-7 rounded-max bg-background px-8 py-16 text-center">
-            <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">Special Offer</p>
+            <p className="text-eyebrow font-medium tracking-[0.02em] uppercase">Limited Time</p>
 
             <div className="flex flex-col items-center gap-5">
               <h2 className="text-h2">
-                <span className="font-display">The Wellness </span>
-                <span className="font-serif italic">You Deserve</span>
+                <span className="font-display">Your Wellness </span>
+                <span className="font-serif italic">Awaits</span>
               </h2>
-              <p className="max-w-[448px] text-body-lg">Enjoy 20% off massage and treatments.</p>
+              <p className="max-w-[448px] text-body-lg">Book today and receive a complimentary aromatherapy upgrade with any massage.</p>
             </div>
 
             <Button asChild variant="brown">

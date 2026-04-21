@@ -11,8 +11,8 @@ type HeroSubpageProps = {
 
 export function HeroSubpage({
   title,
-  description = 'Personalized therapies designed around your needs.',
-  ctaLabel = 'Explore Pricing',
+  description = 'Explore our full range of therapeutic services.',
+  ctaLabel = 'Book Now',
   ctaHref = '/',
   bg = 'yellow',
 }: HeroSubpageProps) {
@@ -25,8 +25,8 @@ export function HeroSubpage({
           <h1 className="max-w-[560px] text-h1 text-primary">
             {title ?? (
               <>
-                <span className="font-display">Tailored Care </span>
-                <span className="font-serif italic">for Every Body</span>
+                <span className="font-display">Our </span>
+                <span className="font-serif italic">Treatments</span>
               </>
             )}
           </h1>

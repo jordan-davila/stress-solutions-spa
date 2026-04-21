@@ -2,40 +2,14 @@ import { Star } from '@ui/components'
 
 const members = [
   {
-    name: 'Sophia',
-    position: 'Lead Therapist',
-    image:
-      'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c2aadebb5e77673b6b36ff_Sophia.avif',
+    name: 'Betsy Pastor',
+    position: 'Founder & CEO',
+    image: '/images/team/betsy-pastor.webp',
   },
   {
-    name: 'Daniel',
-    position: 'Esthetician',
-    image:
-      'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c2aade2237ff93ed0bb592_Daniel.avif',
-  },
-  {
-    name: 'Chloe',
-    position: 'Aromatherapy Specialist',
-    image:
-      'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c2aaded1c70c9f0ab560b9_Maya.avif',
-  },
-  {
-    name: 'Ethan',
-    position: 'Deep Tissue Therapist',
-    image:
-      'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c2aade793acf93a06b8e57_Ethan.avif',
-  },
-  {
-    name: 'Isabella',
-    position: 'Skincare Expert',
-    image:
-      'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c2aade3b1d66a910716c27_Isabella.avif',
-  },
-  {
-    name: 'Olivia',
-    position: 'Guest Coordinator',
-    image:
-      'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c2aadec369983ba019c0be_Olivia.avif',
+    name: 'Monica Lopez',
+    position: 'Spa Specialist',
+    image: '/images/team/monica-lopez.webp',
   },
 ]
 
@@ -51,16 +25,16 @@ export function Team() {
           </p>
           <h2 className="text-h2 text-primary">
             <span className="font-display">
-              The People{' '}
+              Expert{' '}
             </span>
             <span className="font-serif italic">
-              Behind Opalya
+              Beauticians
             </span>
           </h2>
         </div>
 
         {/* Team grid */}
-        <div className="grid grid-cols-1 gap-5 desktop:grid-cols-3">
+        <div className="mx-auto grid max-w-2xl grid-cols-1 gap-5 desktop:grid-cols-2">
           {members.map((member, index) => (
             <div
               key={index}

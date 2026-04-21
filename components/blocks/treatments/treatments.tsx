@@ -40,7 +40,7 @@ const TREATMENTS = [
     name: 'Head & Foot Therapy',
     image:
       'https://cdn.prod.website-files.com/68bef43c80133ee28644052d/68c000728832ac6a138df937_Head%20%26%20Foot%C2%A0Therapy.avif',
-    gridArea: '3 / 2 / 4 / 7',
+    gridArea: '3 / 2 / 4 / 6',
     pt: '', // .with-gap.fifth-image: padding-top overridden to 0
   },
   {
